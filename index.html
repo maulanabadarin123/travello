@@ -1,0 +1,434 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travello</title>
+  <link href="./src/output.css" rel="stylesheet">
+  <link rel="stylesheet" href="./public/fontawesome/css/fontawesome.min.css">
+  <link rel="stylesheet" href="./public/fontawesome/css/solid.min.css">
+  <link rel="stylesheet" href="./public/fontawesome/css/regular.min.css">
+  <link rel="stylesheet" href="./public/fontawesome/css/brands.min.css">
+   <style>
+    /* Fade-in keyframes */
+    @keyframes fadeInUp {
+      0% { opacity: 0; transform: translateY(40px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    .fade-in-up {
+      animation: fadeInUp 1s ease-out forwards;
+    }
+
+    /* Scale-up image */
+    .zoom-hover:hover {
+      transform: scale(1.05);
+      transition: transform 0.4s ease;
+    }
+
+    /* Navbar smooth bg */
+    .sticky-nav {
+      transition: background 0.3s ease, box-shadow 0.3s ease;
+    }
+    .sticky-nav.scrolled {
+      background: white;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body class="bg-[#f7f9f4] text-gray-900">
+
+    <!-- Navbar -->
+    <header class="bg-[#f7f9f4] top-0 left-0 w-full z-50">
+      <nav class="container flex justify-between items-center mx-auto px-4 py-4">
+        
+        <!-- Brand -->
+        <div class="text-2xl font-extrabold fade-in-up">
+          Travello
+        </div>
+
+        <!-- Desktop Menu -->
+        <div class="hidden md:flex gap-8 font-medium fade-in-up">
+          <a href="#">Overview</a>
+          <a href="#">Features</a>
+          <a href="#">Testimonial</a>
+          <a href="#">Pricing</a>
+          <a href="#">Blogs</a>
+        </div>
+
+        <!-- CTA -->
+        <div class="hidden md:block">
+          <a href="#" class="px-6 py-3 bg-gray-900 text-white rounded-full">Travel Now</a>
+        </div>
+
+        <!-- Mobile Hamburger -->
+        <button id="menu-btn" class="md:hidden text-2xl">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </nav>
+
+      <!-- Mobile Menu -->
+      <div id="menu" class="hidden flex-col bg-[#f7f9f4] shadow-md md:hidden px-6 py-4 space-y-4">
+        <div class="flex flex-col gap-3">
+            <a href="#">Overview</a>
+            <a href="#">Features</a>
+            <a href="#">Testimonial</a>
+            <a href="#">Pricing</a>
+            <a href="#">Blogs</a>
+        </div>
+        <a href="#" class="block px-6 py-3 bg-gray-900 text-white rounded-full text-center">Travel Now</a>
+      </div>
+    </header>
+
+    <!-- CONTENT -->
+    <main class="pt-10">
+            <!-- Start Header -->
+        <section class="container mx-auto px-6 py-16 grid grid-cols-1 md:grid-cols-2 items-center gap-12">
+        
+            <!-- Left Content -->
+            <div class="flex flex-col gap-6 fade-in-up">
+            <div class="flex items-center gap-6">
+                <h1 class="text-6xl md:text-8xl font-extrabold leading-tight">
+                EXPLORE
+            </h1>
+            <button class="bg-gradient-to-r from-orange-500 to-yellow-500 px-10 md:py-3 py-2 text-white text-3xl rounded-full ms-6 shadow-lg hover:scale-110 transition">
+                <i class="fa-solid fa-earth-asia"></i>
+                </button>
+            </div>
+            <div class="flex items-center gap-6">
+                <button class="bg-gradient-to-r from-orange-500 to-yellow-500 px-10 md:py-3 py-2 text-white text-3xl rounded-ss-full rounded-r-full me-8 shadow-lg hover:scale-110 transition">
+                <i class="fa-solid fa-arrow-right"></i>
+                </button>
+                <h1 class="text-6xl md:text-8xl font-extrabold">WORLD</h1>
+            </div>
+
+            <div class="flex items-center gap-4">
+                <i class="fa-solid fa-clover text-xl"></i>
+                <p class="text-gray-600 text-sm max-w-sm">
+                Travel is the movement of people between distant geographical locations. Travel can be done by foot, bicycle.
+                </p>
+            </div>
+            </div>
+
+            <!-- Right Image with circular text -->
+        <div class="relative flex justify-center items-center fade-in-up">
+            <div class="relative w-80 h-80 zoom-hover">
+                <!-- Circular Text di luar gambar -->
+            <svg viewBox="0 0 220 220" class="absolute inset-0 w-full h-full z-10 pointer-events-none">
+            <path id="circlePath" fill="none" d="M110,110 m-95,0 a95,95 0 1,1 190,0 a95,95 0 1,1 -190,0"/>
+            <text font-size="12" fill="#555" letter-spacing="3">
+                <textPath href="#circlePath" startOffset="50%">
+                FIND THE BEST PLACE TO TRAVEL AND RELAX YOURSELF
+                </textPath>
+            </text>
+            </svg>
+                <!-- Circle Image -->
+                <img src="./public/assets/travel7.jpg" 
+                    alt="Travel" 
+                    class="absolute top-1/2 left-1/2 w-72 h-72 object-cover rounded-full border-[6px] border-white shadow-lg -translate-x-1/2 -translate-y-1/2">
+            </div>
+            </div>
+        </section>
+        <!-- End Header -->
+
+        <section class="container mx-auto px-6 py-10">
+            <div class="flex flex-wrap items-center justify-between gap-8">
+
+            <!-- Left: Travel Places -->
+            <div class="flex items-center gap-4 bg-white shadow-md rounded-full px-6 py-3">
+                <div class="flex -space-x-4">
+                <img src="./public/assets/travel4.jpg" class="w-16 h-16 rounded-full border-2 border-white">
+                <img src="./public/assets/travel8.jpg" class="w-16 h-16 rounded-full border-2 border-white">
+                </div>
+                <div>
+                <h2 class="text-2xl font-bold">10,000+</h2>
+                <p class="text-gray-600 text-sm">Travel places</p>
+                </div>
+            </div>
+
+            <!-- Middle: Partners -->
+            <div class="flex items-center gap-4 bg-white shadow-md rounded-full px-6 py-3">
+                <img src="https://picsum.photos/60/60?people" class="w-12 h-12 rounded-full object-cover">
+                <div>
+                <h2 class="font-bold">Partners</h2>
+                <p class="text-gray-600 text-sm">Places you can trust most of the time</p>
+                </div>
+            </div>
+
+            <!-- Right: Our Story -->
+            <div class="flex items-center gap-4 bg-white shadow-md rounded-r-full rounded-ss-full px-6 py-3">
+            <div>
+                <h2 class="font-bold">Our story</h2>
+                <p class="text-gray-600 text-sm max-w-xs">
+                Travel is the movement of people between distant geographical locations.
+                </p>
+            </div>
+                <!-- Button -->
+            <button class="bg-gradient-to-r from-orange-500 to-yellow-500 text-white w-12 h-12 rounded-full flex items-center justify-center shadow-md">
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+            </div>
+            </div>
+        </section>
+
+    <section class="container mx-auto px-6 py-10">
+    <h1 class="text-center text-4xl font-bold mb-10 fade-in-up">Discover The World</h1>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        
+        <!-- Card 1 -->
+        <div class="overflow-hidden fade-in-up zoom-hover">
+        <img src="./public/assets/travel1.jpg" alt="Grand Canyon" class="rounded-3xl w-full h-64 object-cover">
+        <p class="font-light mt-3 mb-2">
+            <i class="fa-solid fa-location-dot text-amber-600"></i> Grand Canyon, USA
+        </p>
+        <h2 class="text-xl font-bold mb-5">Shadowpeak Canyon</h2>
+        <div class="flex items-center justify-between bg-amber-600 rounded-full p-3 cursor-pointer">
+            <p class="text-white font-semibold">$ 340 / Night</p>
+            <p class="text-white">View Detail</p>
+        </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="overflow-hidden fade-in-up zoom-hover">
+        <img src="./public/assets/travel2.jpg" alt="Bali Beach" class="rounded-3xl w-full h-64 object-cover">
+        <p class="font-light mt-3 mb-2">
+            <i class="fa-solid fa-location-dot text-amber-600"></i> Bali, Indonesia
+        </p>
+        <h2 class="text-xl font-bold mb-5">Sunset Paradise</h2>
+        <div class="flex items-center justify-between bg-amber-600 rounded-full p-3 cursor-pointer">
+            <p class="text-white font-semibold">$ 210 / Night</p>
+            <p class="text-white">View Detail</p>
+        </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="overflow-hidden fade-in-up zoom-hover">
+        <img src="./public/assets/travel3.jpg" alt="Swiss Alps" class="rounded-3xl w-full h-64 object-cover">
+        <p class="font-light mt-3 mb-2">
+            <i class="fa-solid fa-location-dot text-amber-600"></i> Swiss Alps, Switzerland
+        </p>
+        <h2 class="text-xl font-bold mb-5">Crystal Peak Lodge</h2>
+        <div class="flex items-center justify-between bg-amber-600 rounded-full p-3 cursor-pointer">
+            <p class="text-white font-semibold">$ 480 / Night</p>
+            <p class="text-white">View Detail</p>
+        </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="overflow-hidden fade-in-up zoom-hover">
+        <img src="./public/assets/travel4.jpg" alt="Santorini" class="rounded-3xl w-full h-64 object-cover">
+        <p class="font-light mt-3 mb-2">
+            <i class="fa-solid fa-location-dot text-amber-600"></i> Santorini, Greece
+        </p>
+        <h2 class="text-xl font-bold mb-5">Blue Horizon Villa</h2>
+        <div class="flex items-center justify-between bg-amber-600 rounded-full p-3 cursor-pointer">
+            <p class="text-white font-semibold">$ 390 / Night</p>
+            <p class="text-white">View Detail</p>
+        </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="overflow-hidden fade-in-up zoom-hover">
+        <img src="./public/assets/travel5.jpg" alt="Kyoto" class="rounded-3xl w-full h-64 object-cover">
+        <p class="font-light mt-3 mb-2">
+            <i class="fa-solid fa-location-dot text-amber-600"></i> Kyoto, Japan
+        </p>
+        <h2 class="text-xl font-bold mb-5">Zen Garden Retreat</h2>
+        <div class="flex items-center justify-between bg-amber-600 rounded-full p-3 cursor-pointer">
+            <p class="text-white font-semibold">$ 250 / Night</p>
+            <p class="text-white">View Detail</p>
+        </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="overflow-hidden fade-in-up zoom-hover">
+        <img src="./public/assets/travel6.jpg" alt="Maldives" class="rounded-3xl w-full h-64 object-cover">
+        <p class="font-light mt-3 mb-2">
+            <i class="fa-solid fa-location-dot text-amber-600"></i> Maldives, Indian Ocean
+        </p>
+        <h2 class="text-xl font-bold mb-5">Ocean Breeze Villa</h2>
+        <div class="flex items-center justify-between bg-amber-600 rounded-full p-3 cursor-pointer">
+            <p class="text-white font-semibold">$ 620 / Night</p>
+            <p class="text-white">View Detail</p>
+        </div>
+        </div>
+
+    </div>
+    </section>
+
+    <section class="container mx-auto px-6 py-10 text-center">
+    <!-- Title -->
+    <h2 class="text-3xl font-bold mb-2 fade-in-up">Our best feature</h2>
+    <p class="text-gray-600 mb-12 fade-in-up">for the customer who believe in us</p>
+
+    <!-- Features -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        
+        <!-- Feature 1 -->
+        <div class="bg-white shadow-md rounded-full w-64 h-64 flex flex-col items-center justify-center mx-auto transition transform hover:scale-105">
+        <h3 class="text-2xl font-bold text-amber-600 mb-2">01</h3>
+        <h4 class="text-lg font-semibold mb-2">Tour guide</h4>
+        <p class="text-gray-500 text-sm px-6">
+            Best travel guidance for an enjoyable and safe vacation
+        </p>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="bg-white shadow-md rounded-full w-64 h-64 flex flex-col items-center justify-center mx-auto transition transform hover:scale-105">
+        <h3 class="text-2xl font-bold text-amber-600 mb-2">02</h3>
+        <h4 class="text-lg font-semibold mb-2">Reliable travel</h4>
+        <p class="text-gray-500 text-sm px-6">
+            Safe and trusted service for all destinations worldwide
+        </p>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="bg-white shadow-md rounded-full w-64 h-64 flex flex-col items-center justify-center mx-auto transition transform hover:scale-105">
+        <h3 class="text-2xl font-bold text-amber-600 mb-2">03</h3>
+        <h4 class="text-lg font-semibold mb-2">Friendly price</h4>
+        <p class="text-gray-500 text-sm px-6">
+            Affordable packages that suit all budgets and travelers
+        </p>
+        </div>
+
+    </div>
+    </section>
+
+    <section class="container mx-auto px-6 py-10">
+    <!-- Title -->
+    <h2 class="text-center text-2xl md:text-3xl font-bold mb-12 fade-in-up">
+        Our best clients words
+    </h2>
+
+    <!-- Testimonials Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        
+        <!-- Card 1 -->
+        <div class="bg-white p-6 rounded-2xl shadow-md relative overflow-hidden fade-in-up zoom-hover">
+        <span class="text-4xl text-amber-500 absolute top-4 left-4">“</span>
+        <p class="text-gray-600 mt-8 mb-6">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent commodo cursus magna, vel scelerisque nisl consectetur.
+        </p>
+        <div class="flex items-center gap-3">
+            <img src="https://i.pravatar.cc/50?img=1" alt="client" class="w-10 h-10 rounded-full">
+            <div>
+            <h4 class="font-bold">Johnny William</h4>
+            <p class="text-sm text-gray-500">Traveler</p>
+            </div>
+        </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="bg-white p-6 rounded-2xl shadow-md relative overflow-hidden fade-in-up zoom-hover">
+        <span class="text-4xl text-amber-500 absolute top-4 left-4">“</span>
+        <p class="text-gray-600 mt-8 mb-6">
+            Donec ullamcorper nulla non metus auctor fringilla. Nulla vitae elit libero, a pharetra augue.
+        </p>
+        <div class="flex items-center gap-3">
+            <img src="https://i.pravatar.cc/50?img=2" alt="client" class="w-10 h-10 rounded-full">
+            <div>
+            <h4 class="font-bold">Ashley Flores</h4>
+            <p class="text-sm text-gray-500">Backpacker</p>
+            </div>
+        </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="bg-white p-6 rounded-2xl shadow-md relative overflow-hidden fade-in-up zoom-hover">
+        <span class="text-4xl text-amber-500 absolute top-4 left-4">“</span>
+        <p class="text-gray-600 mt-8 mb-6">
+            Aenean lacinia bibendum nulla sed consectetur. Cras justo odio, dapibus ac facilisis in.
+        </p>
+        <div class="flex items-center gap-3">
+            <img src="https://i.pravatar.cc/50?img=3" alt="client" class="w-10 h-10 rounded-full">
+            <div>
+            <h4 class="font-bold">Jenny Wilson</h4>
+            <p class="text-sm text-gray-500">Photographer</p>
+            </div>
+        </div>
+        </div>
+
+    </div>
+
+    <!-- Slider Indicators -->
+    <div class="flex justify-center mt-10 space-x-2">
+        <span class="w-3 h-3 rounded-full bg-amber-600"></span>
+        <span class="w-3 h-3 rounded-full bg-gray-300"></span>
+        <span class="w-3 h-3 rounded-full bg-gray-300"></span>
+    </div>
+    </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white mt-20">
+      <div class="container mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-4 gap-8">
+        
+        <!-- Brand -->
+        <div>
+          <h2 class="text-2xl font-extrabold mb-4">Travello</h2>
+          <p class="text-gray-400 text-sm">
+            Explore the world with ease and comfort.  
+            Your best travel companion for every destination.
+          </p>
+        </div>
+
+        <!-- Links -->
+        <div>
+          <h3 class="font-bold mb-4">Quick Links</h3>
+          <ul class="space-y-2 text-gray-400">
+            <li><a href="#" class="hover:text-white">Overview</a></li>
+            <li><a href="#" class="hover:text-white">Features</a></li>
+            <li><a href="#" class="hover:text-white">Testimonial</a></li>
+            <li><a href="#" class="hover:text-white">Pricing</a></li>
+            <li><a href="#" class="hover:text-white">Blogs</a></li>
+          </ul>
+        </div>
+
+        <!-- Support -->
+        <div>
+          <h3 class="font-bold mb-4">Support</h3>
+          <ul class="space-y-2 text-gray-400">
+            <li><a href="#" class="hover:text-white">Help Center</a></li>
+            <li><a href="#" class="hover:text-white">FAQs</a></li>
+            <li><a href="#" class="hover:text-white">Contact Us</a></li>
+            <li><a href="#" class="hover:text-white">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <!-- Social -->
+        <div>
+          <h3 class="font-bold mb-4">Follow Us</h3>
+          <div class="flex gap-4 text-xl">
+            <a href="#"><i class="fa-brands fa-facebook hover:text-amber-500"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter hover:text-amber-500"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram hover:text-amber-500"></i></a>
+            <a href="#"><i class="fa-brands fa-youtube hover:text-amber-500"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom -->
+      <div class="border-t border-gray-700 text-center py-4 text-gray-500 text-sm">
+        © 2025 Travello. All Rights Reserved.
+      </div>
+    </footer>
+
+    <!-- Script for Menu -->
+    <script>
+      const menuBtn = document.getElementById('menu-btn');
+      const menu = document.getElementById('menu');
+      let menuOpen = false;
+
+      menuBtn.addEventListener('click', () => {
+        menu.classList.toggle('hidden');
+        menuOpen = !menuOpen;
+        menuBtn.innerHTML = menuOpen 
+          ? '<i class="fa-solid fa-xmark"></i>' 
+          : '<i class="fa-solid fa-bars"></i>';
+      });
+    </script>
+
+    <script src="./public/fontawesome/js/fontawesome.min.js"></script>
+    <script src="./public/fontawesome/js/solid.js"></script>
+</body>
+</html>
